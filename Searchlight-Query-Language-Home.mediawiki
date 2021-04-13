@@ -30,8 +30,3 @@ public IntegrationModel[] Query(string Filter, string OrderBy, int Skip, int Tak
     return results;
 }
 ```
-
-
-The Searchlight API uses a few common parameters:
-
-* **Query** - The 
